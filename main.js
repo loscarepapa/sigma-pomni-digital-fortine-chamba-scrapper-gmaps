@@ -65,9 +65,9 @@ function sendProgress(msg) {
 ipcMain.handle('save-file', async (_, { type }) => {
   if (!lastFiles[`${type}Path`]) return;
   const map = {
-    json: { name: 'Hasil.json', path: lastFiles.jsonPath },
-    csv: { name: 'Hasil.csv', path: lastFiles.csvPath },
-    report: { name: 'Hasil_Report.txt', path: lastFiles.reportPath }
+    json: { name: 'Resultados.json', path: lastFiles.jsonPath },
+    csv: { name: 'Resultados.csv', path: lastFiles.csvPath },
+    report: { name: 'Resultados.txt', path: lastFiles.reportPath }
   };
   const { filePath } = await dialog.showSaveDialog({
     title: `Simpan ${type.toUpperCase()}`,

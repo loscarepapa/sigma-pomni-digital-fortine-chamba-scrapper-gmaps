@@ -16,7 +16,7 @@ async function extractBusinessData(page) {
       latitude: '',
       longitude: '',
       placeId: '',
-      googleMapsUrl: window.location.href
+      googleMapsUrl: window.location.href.replace(/[?&]hl=[^&]*/, '').replace(/\?$/, '') + (window.location.href.includes('?') ? '&' : '?') + 'hl=es'
     };
 
     // --- ADDRESS ---
